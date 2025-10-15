@@ -1,0 +1,3 @@
+Model,Type,AIC,Log_Likelihood,Sample_Size,Overdispersion_Ratio
+Rat Arrivals,poisson,3556.493314822148,-1770.246657411074,1833,-5.518604947238156
+Bat Landings,negative_binomial,16121.157813050739,-8050.578906525369,1833,455.1547425538961

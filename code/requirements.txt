@@ -1,0 +1,13 @@
+# HIT140 Assessment 3: Bat vs Rat Analysis
+# Required Python packages
+
+pandas>=1.3.0
+numpy>=1.21.0
+matplotlib>=3.4.0
+seaborn>=0.11.0
+statsmodels>=0.12.0
+scikit-learn>=1.0.0
+scipy>=1.7.0
+python-docx>=0.8.11
+jupyter>=1.0.0
+nbconvert>=6.0.0

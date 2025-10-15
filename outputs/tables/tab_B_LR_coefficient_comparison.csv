@@ -1,0 +1,6 @@
+Variable,β̂_winter (95% CI),β̂_spring (95% CI),Δ = β̂_spring − β̂_winter,Interpretation
+const,"0.168 (0.078, 0.259)","0.334 (0.229, 0.439)",0.166,Baseline difference
+z_hours_after_sunset,"-0.050 (-0.258, 0.157)","-0.343 (-0.667, -0.020)",-0.293,Later hours reduce arrivals more in spring
+sin_24h,"-0.038 (-0.158, 0.083)","0.114 (-0.022, 0.250)",0.152,Seasonal interaction effect
+cos_24h,"-0.068 (-0.386, 0.250)","-0.656 (-1.148, -0.165)",-0.589,Seasonal interaction effect
+z_food_availability,"-0.018 (-0.073, 0.036)","0.066 (-0.009, 0.141)",0.085,Elasticity higher in spring
